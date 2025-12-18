@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pemulihan Ketenagakerjaan Pasca Pandemi: Sudah Pulihkah Indonesia?</title>
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+            line-height: 1.9;
+        }
+        .essay {
+            max-width: 900px;
+            margin: 30px auto;
+            background: #ffffff;
+            padding: 35px 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        h2 {
+            color: #1a5276;
+            margin-top: 40px;
+        }
+        p {
+            text-align: justify;
+            font-size: 17px;
+        }
+        .identity {
+            background: #eef2f6;
+            padding: 15px;
+            margin-bottom: 30px;
+            font-size: 15px;
+        }
+        .quote {
+            font-style: italic;
+            background: #fdf3d7;
+            padding: 15px;
+            border-left: 5px solid #f1c40f;
+            margin: 25px 0;
+        }
+        .chart-box {
+            margin: 40px 0;
+        }
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<div class="essay">
+
+    <h1>Pemulihan Ketenagakerjaan Pasca Pandemi:<br>Sudah Pulihkah Indonesia?</h1>
+
+    <div class="identity">
+        <strong>Penulis:</strong> Muhammad Alinur Saputra<br>
+        <strong>NIM:</strong> 2561516055<br>
+        <strong>Program Studi:</strong> BD AC
+    </div>
+
+    <p>
+        Pandemi COVID-19 meninggalkan luka yang dalam bagi dunia kerja Indonesia.
+        Pemutusan hubungan kerja, tutupnya usaha kecil, dan hilangnya sumber pendapatan
+        menjadi pengalaman pahit bagi jutaan pekerja. Kini, ketika ekonomi mulai bangkit,
+        muncul satu pertanyaan penting: <strong>apakah ketenagakerjaan Indonesia benar-benar sudah pulih?</strong>
+    </p>
+
+    <p>
+        Data Badan Pusat Statistik (BPS) menunjukkan tren yang cukup optimis.
+        Tingkat pengangguran terbuka menurun, upah rata-rata meningkat,
+        dan jumlah pekerja formal perlahan bertambah. Namun, di balik angka-angka tersebut,
+        tersimpan persoalan struktural yang tidak bisa diabaikan, terutama bagi generasi muda.
+    </p>
+
+    <h2>Pemulihan di Atas Kertas</h2>
+    <p>
+        Secara kuantitatif, pasar tenaga kerja memang menunjukkan perbaikan.
+        Penurunan tingkat pengangguran dari tahun ke tahun memberi kesan bahwa
+        pemulihan ekonomi telah berjalan dengan baik.
+        Banyak orang kembali bekerja, dan roda ekonomi kembali berputar.
+    </p>
+
+    <div class="chart-box">
+        <canvas id="tptChart"></canvas>
+    </div>
+
+    <p>
+        Namun, pemulihan ini lebih banyak tercermin pada <em>jumlah</em> pekerja,
+        bukan pada <em>kualitas</em> pekerjaan. Banyak pekerjaan baru tercipta
+        di sektor informal, dengan upah yang relatif rendah dan minim perlindungan sosial.
+    </p>
+
+    <h2>Generasi Muda yang Tertinggal</h2>
+    <p>
+        Salah satu indikator paling mengkhawatirkan adalah tingginya angka
+        pemuda NEET (Not in Employment, Education, or Training).
+        Artinya, masih banyak anak muda yang tidak bekerja,
+        tidak bersekolah, dan tidak mengikuti pelatihan apa pun.
+    </p>
+
+    <div class="chart-box">
+        <canvas id="neetChart"></canvas>
+    </div>
+
+    <div class="quote">
+        “Ketika pemuda tidak terserap dalam dunia kerja, yang hilang bukan hanya pendapatan hari ini,
+        tetapi juga potensi masa depan bangsa.”
+    </div>
+
+    <p>
+        Kondisi ini menunjukkan bahwa pemulihan ekonomi belum sepenuhnya inklusif.
+        Jika dibiarkan, Indonesia berisiko kehilangan momentum bonus demografi,
+        karena generasi mudanya tidak siap menghadapi perubahan dunia kerja
+        yang semakin menuntut keterampilan.
+    </p>
+
+    <h2>Upah dan Formalitas Kerja</h2>
+    <p>
+        Di sisi lain, data BPS juga mencatat peningkatan upah rata-rata
+        dan persentase pekerja formal. Ini merupakan sinyal positif,
+        meskipun peningkatannya masih tergolong lambat.
+    </p>
+
+    <div class="chart-box">
+        <canvas id="upahFormalChart"></canvas>
+    </div>
+
+    <p>
+        Tantangannya adalah memastikan bahwa pertumbuhan ekonomi ke depan
+        mampu menciptakan lebih banyak pekerjaan yang layak,
+        stabil, dan memiliki jaminan sosial.
+        Tanpa itu, pemulihan hanya akan dinikmati oleh sebagian kelompok saja.
+    </p>
+
+    <h2>Penutup</h2>
+    <p>
+        Pemulihan ketenagakerjaan pasca pandemi di Indonesia memang sedang berjalan,
+        tetapi belum sepenuhnya tuntas. Penurunan pengangguran patut diapresiasi,
+        namun kualitas pekerjaan dan keterlibatan pemuda masih menjadi pekerjaan rumah besar.
+    </p>
+    <p>
+        Ke depan, kebijakan ketenagakerjaan tidak cukup hanya mengejar angka pertumbuhan,
+        tetapi harus berfokus pada pengembangan keterampilan, perluasan kerja formal,
+        dan penciptaan peluang yang adil bagi generasi muda.
+        Hanya dengan cara itulah pemulihan ekonomi dapat benar-benar dirasakan oleh semua.
+    </p>
+
+    <footer>
+        Artikel Opini Ketenagakerjaan | Sumber Data: BPS (2022–2024)
+    </footer>
+
+</div>
+
+<script>
+    // Grafik TPT
+    new Chart(document.getElementById('tptChart'), {
+        type: 'line',
+        data: {
+            labels: ['2022', '2023', '2024'],
+            datasets: [{
+                label: 'Tingkat Pengangguran Terbuka (%)',
+                data: [5.86, 5.32, 4.91],
+                borderWidth: 2,
+                fill: false
+            }]
+        }
+    });
+
+    // Grafik NEET
+    new Chart(document.getElementById('neetChart'), {
+        type: 'bar',
+        data: {
+            labels: ['2022', '2023', '2024'],
+            datasets: [{
+                label: 'NEET Usia 15–24 (%)',
+                data: [20.5, 20.0, 19.5]
+            }]
+        }
+    });
+
+    // Grafik Upah & Formal
+    new Chart(document.getElementById('upahFormalChart'), {
+        type: 'line',
+        data: {
+            labels: ['2022', '2023', '2024'],
+            datasets: [
+                {
+                    label: 'Upah Rata-rata (juta Rp)',
+                    data: [3.07, 3.18, 3.27],
+                    borderWidth: 2
+                },
+                {
+                    label: 'Pekerja Formal (%)',
+                    data: [40, 42, 44],
+                    borderWidth: 2
+                }
+            ]
+        }
+    });
+</script>
+
+</body>
+</html>
